@@ -1,0 +1,15 @@
+{
+  "name": "Tractor Kne",
+  "short_name": "Tractor Kne",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#15803d",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2318/2318456.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
